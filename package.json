@@ -1,0 +1,40 @@
+{
+  "name": "squeezyexit-audit",
+  "version": "1.0.0",
+  "description": "Stage 1 read-only codebase audit CLI for apps migrating off Lemon Squeezy before the March 31, 2027 shutdown.",
+  "type": "module",
+  "bin": {
+    "squeezyexit-audit": "./bin/squeezyexit-audit.mjs"
+  },
+  "files": [
+    "bin/",
+    "gists/",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "keywords": [
+    "lemon-squeezy",
+    "migration",
+    "polar",
+    "paddle",
+    "merchant-of-record",
+    "audit",
+    "cli",
+    "saas",
+    "ai-skills"
+  ],
+  "homepage": "https://squeezyexit.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/misssilvermaris-pm/squeezyexit-audit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/misssilvermaris-pm/squeezyexit-audit/issues"
+  },
+  "license": "MIT"
+}

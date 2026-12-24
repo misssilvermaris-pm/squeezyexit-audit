@@ -9,14 +9,14 @@ Scans Next.js, Node.js, Laravel, desktop apps, and browser extensions for all 6 
 Run directly with `npx` (Node.js >= 18, zero external runtime dependencies):
 
 ```bash
-npx squeezyexit-audit
+npx github:misssilvermaris-pm/squeezyexit-audit
 ```
 
 Scan a specific directory or emit machine-readable JSON for CI / AI agents:
 
 ```bash
-npx squeezyexit-audit ./my-saas-app
-npx squeezyexit-audit ./my-saas-app --json
+npx github:misssilvermaris-pm/squeezyexit-audit ./my-saas-app
+npx github:misssilvermaris-pm/squeezyexit-audit ./my-saas-app --json
 ```
 
 ## Install as an AI Agent Skill
@@ -57,11 +57,11 @@ Lemon Squeezy Shutdown Deadline: March 31, 2027 (99 days remaining)
 
 | Merchant of Record | Headline Pricing & Surcharges | Key Trade-off / Breakeven |
 | :--- | :--- | :--- |
-| **Polar** | 4% + $0.40 (Standard) / Pro plan lowers rate | **Polar Pro breakeven `~$1,379/mo`**; note `polar_whs_` signs with literal UTF-8 bytes |
+| **Polar** | Starter $0/mo (5% + $0.50) · Pro $20/mo (3.8% + $0.40) + 1.5% intl | **Polar Pro breakeven `~$1,379/mo`** at $40 avg (`~$1,295/mo` at $29); note `polar_whs_` signs with literal UTF-8 bytes |
 | **Creem** | 3.9% + $0.40, **`0%` international fee** | Strongest net take-home for global indie SaaS & AI apps |
 | **Dodo Payments** | 4% + $0.40 base, **`+1.5%` international**, **`+0.5%` subscription** | Wide emerging-market reach; factor intl + sub add-ons into MRR math |
 | **Paddle** | 5% + $0.50 all-in | Mature B2B invoicing, enterprise tax compliance, and built-in retention |
-| **Stripe Managed Payments** | Stripe base + MoR uplift | **Limited to 37 supported countries** (~150+ countries excluded) |
+| **Stripe Managed Payments** | Stripe processing + 1.5% promo MoR (3.5% after Dec 2027) + ~0.7% Billing on subs | **Limited to ~38 supported jurisdictions (incl. Gibraltar)** (~150+ countries excluded) |
 
 Run your exact MRR, AOV, and international buyer split in the free calculator: **[squeezyexit.com/#calculator](https://squeezyexit.com/#calculator)**
 
